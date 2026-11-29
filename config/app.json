@@ -1,6 +1,10 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "PANEL FELIX JASTEB",
+  "packageName": "com.web2apk.panelfelixjasteb2z2a",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "location",
+    "wifi_state"
+  ]
 }
